@@ -25,7 +25,13 @@ Modify `heroes.component.html`
 ```
 {{hero}}
 ```
+# Show the HeroesComponent view
+Modify `src/app/app.component.html`
 
+```
+<h1>{{title}}</h1>
+<app-heroes></app-heroes>
+```
 # Create a Hero interface 
 1. Add `src/app/hero.ts`
 ```
@@ -33,9 +39,9 @@ export interface Hero {
   id: number;
   name: string;
 }
-
+```
 2. modify `src/app/heroes/heroes.component.ts`
-
+```
 import { Component, OnInit } from '@angular/core';
 import { Hero } from '../hero';
 
@@ -89,4 +95,23 @@ Angular needs to know how the pieces of your application fit together and what o
 
 Two place to add metadata
 - @Component decorators
-- @NgModule
+- @NgModule decorators
+
+## Import FormsModule
+Modify `app.module.ts `
+```
+import { FormsModule } from '@angular/forms'; // <-- NgModel lives here
+imports: [
+  BrowserModule,
+  FormsModule
+],
+```
+## Declare HeroesComponent
+Modify `app.module.ts `
+```
+import { HeroesComponent } from './heroes/heroes.component';
+declarations: [
+  AppComponent,
+  HeroesComponent
+],
+```

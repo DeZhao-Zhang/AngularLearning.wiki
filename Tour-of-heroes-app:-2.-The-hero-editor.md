@@ -115,3 +115,5 @@ declarations: [
   HeroesComponent
 ],
 ```
+
+# [Final code review](https://angular.io/tutorial/toh-pt1#final-code-review)

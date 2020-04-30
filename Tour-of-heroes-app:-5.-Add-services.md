@@ -9,6 +9,7 @@ Components shouldn't fetch or save data directly. They should focus on presentin
 ng generate service hero
 ```
 2. get hero data
+
 modify `src/app/hero.service.ts`
 
 ```
@@ -21,14 +22,14 @@ getHeroes(): Hero[] {
 ```
 
 ## Provide the HeroService
-**When you provide the service at the root level, Angular creates a single, shared instance of service and injects into any class that asks for it. **
+**When you provide the service at the root level, Angular creates a single, shared instance of service and injects into any class that asks for it.**
 ```
 @Injectable({
   providedIn: 'root',
 })
 ```
 ## Update HeroesComponent
-mofify `src/app/heroes/heroes.component.ts`
+modify `src/app/heroes/heroes.component.ts`
 
 ```
 import { HeroService } from '../hero.service';
@@ -50,7 +51,7 @@ ngOnInit() {
 **change the server from synchronous to asynchronous**
 1. Observable HeroService
 
-mofify `src/app/hero.service.ts`
+modify `src/app/hero.service.ts`
 ```
 import { Observable, of } from 'rxjs';
 

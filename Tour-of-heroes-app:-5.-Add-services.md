@@ -81,7 +81,8 @@ getHeroes(): void {
 ng generate component messages
 ```
 2. add to html
-mofify `src/app/app.component.html`
+
+modify `src/app/app.component.html`
 
 ```
 <h1>{{title}}</h1>
@@ -95,8 +96,7 @@ mofify `src/app/app.component.html`
 ```
 ng generate service message
 ```
-2. modify MessageService
-modify `src/app/message.service.ts`
+2. modify MessageService: `src/app/message.service.ts`
 
 ```
 import { Injectable } from '@angular/core';
@@ -119,6 +119,7 @@ export class MessageService {
 ## Connet with HeroService
 
 1. Inject it into the HeroService
+
 modify `src/app/hero.service.ts `
 ```
 import { MessageService } from './message.service';
@@ -127,6 +128,7 @@ constructor(private messageService: MessageService) { }
 
 ```
 2. Send a message from HeroService
+
 modify `src/app/hero.service.ts `
 ```
 getHeroes(): Observable<Hero[]> {
@@ -136,6 +138,7 @@ getHeroes(): Observable<Hero[]> {
 }
 ```
 ## Display the message from HeroService
+
 modify `src/app/messages/messages.component.ts`
 
 ```
@@ -156,7 +159,7 @@ modify `src/app/messages/messages.component.html`
 ```
 
 ## Add additional messages to messages service
-**Each time you click a hero, a new message appears to record the selection. **
+**Each time you click a hero, a new message appears to record the selection.**
 
 modify `src/app/heroes/heroes.component.ts`
 

@@ -175,3 +175,12 @@ export class HeroesComponent implements OnInit {
     this.messageService.add(`HeroService: Selected hero id=${hero.id}`);
   }
 ```
+
+# [Final code review](https://angular.io/tutorial/toh-pt4#final-code-review)
+
+# Summary
+1. Service
+- create
+- inject
+- observable
+2. service-in-service
